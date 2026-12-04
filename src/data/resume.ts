@@ -134,9 +134,9 @@ export const resume: Resume = {
       location: 'Toronto, Canada',
       dates: 'Sept 2026 – Present',
       bullets: [
-        'Coordinating cross-team DevOps maturity assessments across 100+ products, building automated reporting and metrics tracking on CI/CD, observability, and testing to drive operational improvements.',
-        'Migrating legacy datasets from Amazon S3 and Excel workbooks into DynamoDB, streamlining reporting and analytical workflows for technology and equities teams.',
-        'Reduced application load time by over 93%, from 16 seconds to under 1 second, through caching and data migration.',
+        'Coordinating cross-team DevOps maturity assessments across 60 products and 20 teams, building automated reporting and metrics tracking on CI/CD, observability, and testing to drive operational improvements.',
+        'Migrating Amazon S3 and Excel (pivot tables, macros) datasets into DynamoDB, streamlining reporting and analytical workflows for technology and equities teams.',
+        'Cut application load time by 93% (16 seconds to under 1 second), saving users ~15 seconds per visit through caching and data migration.',
       ],
     },
     {
@@ -156,7 +156,7 @@ export const resume: Resume = {
       location: 'Toronto, Canada',
       dates: 'Jan 2026 – Apr 2026',
       bullets: [
-        'Partnered with Product, Design, and Engineering through Scrum and Kanban ceremonies (sprint planning, sizing, backlog prioritization), tracking delivery in Jira and translating product goals into shippable increments.',
+        'Partnered with Legal, Data, and Engineering in Scrum sprints, closing 20+ Jira tickets on front-end and back-end application issues.',
         'Built a Python AI compliance platform applying machine learning anomaly detection to 1,000+ listings, cutting manual review by 60%; added an OpenAI API RAG chatbot over 500+ region-categorized legal documents.',
         'Developed JavaScript and Go backend services and REST API integrations; drove defect resolution and code reviews that reduced recurring incidents by 47% on owned services.',
       ],
@@ -303,7 +303,7 @@ export const resume: Resume = {
       ],
       bullets: [
         'Framed insider-risk as an analyst-facing product problem on prediction markets; scoped an MVP around unlabeled trade streams and tiered risk signals (rules + Isolation Forest) with narrative explanations for triage.',
-        'Analyzed 600K+ live trades with Isolation Forests to surface actionable risk signals for data-driven decisions, engineering wallet-level features (velocity, sizing, win-rate drift) and segment-specific thresholds, balancing false positives vs. investigation load for demo users.',
+        'Analyzed 600K+ live trades in Jupyter Notebooks using Isolation Forests to surface actionable risk signals for data-driven decisions, engineering wallet-level features (velocity, sizing, win-rate drift) and segment-specific thresholds, balancing false positives vs. investigation load for demo users.',
         'Shipped a live operations dashboard (streaming feeds, on-chain context, radar views, wallet drill-down) for TD Best AI / GenAI Genesis 2026 (Gold sponsor winner).',
       ],
     },
@@ -664,7 +664,7 @@ export const resume: Resume = {
       location: 'Toronto, Canada',
       dates: '2027',
       bullets: [
-        'Leading hospitality and catering operations for the GenAI Genesis 2027 hackathon, coordinating multiple priorities across schedules, logistics, and attendee needs.',
+        'Coordinating logistics and budgeting for 1,500+ attendees at the GenAI Genesis 2027 hackathon; hosting team socials and partnering with the GDG Club at UT Scarborough.',
       ],
     },
     {
