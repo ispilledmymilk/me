@@ -100,12 +100,12 @@ export const resume: Resume = {
   hero: {
     name: 'Sai Pranavi Kasturi',
     tagline:
-      'Computer Science (2B), University of Waterloo. I care about Site Reliability Engineering, DevOps, and production systems — making services scalable, maintainable, and hard to break.',
-    sticker: 'Waterloo CS · SRE · DevOps',
+      'Computer Science (3A), University of Waterloo. I coordinate cross-team delivery, AI/ML operations, and data-driven reporting — turning metrics into operational improvements and keeping production systems reliable.',
+    sticker: 'Waterloo CS · TPM · AI/ML Ops · DevOps',
     headline: {
-      before: 'I keep ',
-      highlight: 'production systems reliable and operable',
-      after: ' — automation, observability, and shipping with confidence.',
+      before: 'I drive ',
+      highlight: 'reliable delivery and data-driven improvements',
+      after: ' — Agile coordination, AI/ML, automated reporting, and shipping with confidence.',
     },
   },
   booking: {
@@ -120,35 +120,54 @@ export const resume: Resume = {
   },
   experience: [
     {
-      title: 'Production Engineer Fellow',
-      company: 'Meta',
-      location: 'USA, Remote',
-      dates: 'June 2026 – Present',
+      title: 'Incoming AI and Data Intern',
+      company: 'CIBC',
+      location: 'Toronto, Canada',
+      dates: 'Jan 2027',
       bullets: [
-        'Selected for the Production Engineering Fellowship, gaining hands-on experience in Site Reliability Engineering, DevOps, and production systems focused on keeping services reliable, scalable, and maintainable.',
+        'Upcoming focus: building, testing, and refining machine-learning, generative-AI, and predictive models for banking workflows; analyzing large datasets with Python, SQL, and Power BI to deliver dashboards and actionable insights.',
       ],
     },
     {
-      title: 'Automation Developer',
+      title: 'DevOps Engineer Intern',
+      company: 'CPP Investments',
+      location: 'Toronto, Canada',
+      dates: 'Sept 2026 – Present',
+      bullets: [
+        'Coordinating cross-team DevOps maturity assessments across 100+ products, building automated reporting and metrics tracking on CI/CD, observability, and testing to drive operational improvements.',
+        'Migrating legacy datasets from Amazon S3 and Excel workbooks into DynamoDB, streamlining reporting and analytical workflows for technology and equities teams.',
+        'Reduced application load time by over 93%, from 16 seconds to under 1 second, through caching and data migration.',
+      ],
+    },
+    {
+      title: 'Production Engineering Fellow',
+      company: 'Meta X MLH',
+      location: 'New York, USA',
+      dates: 'June 2026 – Sept 2026',
+      bullets: [
+        'Led technical scoping and cross-functional coordination with engineers through design reviews and shared debugging to deliver reliability and DevOps projects.',
+        'Built and deployed an open-source web app with Python, Flask, MySQL, and Nginx on Linux, owning full-stack development through production deployment.',
+        'Automated unit test CI/CD and added container monitoring with Prometheus and Grafana, improving visibility into application health and release quality.',
+      ],
+    },
+    {
+      title: 'Full Stack and Automation Developer',
       company: 'Zoocasa',
       location: 'Toronto, Canada',
       dates: 'Jan 2026 – Apr 2026',
       bullets: [
-        'Improved release predictability by building end-to-end test automation (Playwright, Postman) across JS and GoLang services, cutting manual QA effort 60% and shortening feedback loops for frontend and backend product teams.',
-        'Shipped an AI-assisted compliance workflow: natural-language answers over policy docs, structured JSON configs generated from source files, and real-time updates on document changes, reducing manual review and clarifying impact for GTM stakeholders.',
-        'Ran structured post-incident reviews on production defects across codebases; prioritized fixes that cut repeat incidents in high-risk areas and lifted reliability 47% (measurable defect trend).',
-        'Partnered in sprint planning, sizing, and feature prioritization with PM, Design, and Engineering, translating goals into shippable increments and keeping delivery dates honest.',
+        'Partnered with Product, Design, and Engineering through Scrum and Kanban ceremonies (sprint planning, sizing, backlog prioritization), tracking delivery in Jira and translating product goals into shippable increments.',
+        'Built a Python AI compliance platform applying machine learning anomaly detection to 1,000+ listings, cutting manual review by 60%; added an OpenAI API RAG chatbot over 500+ region-categorized legal documents.',
+        'Developed JavaScript and Go backend services and REST API integrations; drove defect resolution and code reviews that reduced recurring incidents by 47% on owned services.',
       ],
     },
     {
-      title: 'QA Specialist',
+      title: 'Software Development Engineer in Test',
       company: 'DocTalk',
       location: 'Toronto, Canada',
       dates: 'May 2025 – Aug 2025',
       bullets: [
-        'Defined and documented 1500+ functional requirements and test cases (edge cases, failure modes), single source of truth between Product and Engineering for scope, acceptance, and release readiness.',
-        'Owned B2B SaaS web work end-to-end: shipped clinician/admin-facing improvements, closed UX gaps from support feedback, and validated flows with clinical stakeholders before release.',
-        'Built automated regression coverage (1000+ scenarios, REST + UI, Playwright/Postman) so teams could ship with clearer risk picture and fewer production surprises.',
+        'Owned end-to-end delivery from requirements to release: defined acceptance criteria with Product, Design, and Engineering in cross-functional Scrum meetings, then validated them with Playwright end-to-end tests across all critical user and admin workflows and raised unit test coverage to 70%.',
       ],
     },
     {
@@ -215,7 +234,7 @@ export const resume: Resume = {
         },
       ],
       bullets: [
-        'Built a distributed real-time pipeline that watches prediction-market order books (bids, asks, trades, resolutions) and flags suspicious wallet patterns — e.g. dumping a huge position seconds before a market resolves.',
+        'Built a distributed real-time pipeline that watches prediction-market order books (bids, asks, trades, resolutions) and flags suspicious wallet patterns — e.g. dumping a huge position seconds before a market resolves — while analyzing the tradeoff between data freshness and ingestion costs.',
         'Ingestion: Scala producer simulates (or later connects to) a live order book and pushes events into Kafka; Spark Structured Streaming cleans the stream, aggregates into 1-minute windows, and applies unit-tested anomaly rules.',
         'Landing & warehouse path: writes cleaned trades and anomaly results as Parquet (GCS in cloud / local file:// in CI); Snowflake + Snowpipe scaffolded for analyst marts when accounts are configured.',
         'Ops layer: Airflow (Cloud Composer) kicks and monitors the Spark/Databricks job with failure alerts; Prometheus + Grafana surface Kafka lag and throughput so pipeline health is visible.',
@@ -284,7 +303,7 @@ export const resume: Resume = {
       ],
       bullets: [
         'Framed insider-risk as an analyst-facing product problem on prediction markets; scoped an MVP around unlabeled trade streams and tiered risk signals (rules + Isolation Forest) with narrative explanations for triage.',
-        'Prioritized 600K+ live trades into wallet-level features (velocity, sizing, win-rate drift) and segment-specific thresholds, balancing false positives vs. investigation load for demo users.',
+        'Analyzed 600K+ live trades with Isolation Forests to surface actionable risk signals for data-driven decisions, engineering wallet-level features (velocity, sizing, win-rate drift) and segment-specific thresholds, balancing false positives vs. investigation load for demo users.',
         'Shipped a live operations dashboard (streaming feeds, on-chain context, radar views, wallet drill-down) for TD Best AI / GenAI Genesis 2026 (Gold sponsor winner).',
       ],
     },
@@ -385,21 +404,29 @@ export const resume: Resume = {
   education: [
     {
       school: 'University of Waterloo',
-      credential: 'Bachelor of Computer Science - 2B',
+      credential: 'Bachelor of Computer Science - 3A',
       location: 'Waterloo, Canada',
       dates: 'Sept 2024 – Present',
     },
   ],
   skills: [
     {
-      label: 'Product & collaboration',
+      label: 'Product, Agile & reporting',
       items: [
-        'Agile',
-        'JIRA',
-        'Figma',
-        'Excel',
+        'Agile/Scrum',
+        'Kanban',
+        'Jira',
+        'JQL',
+        'Product roadmapping',
+        'A/B testing',
         'Tableau',
         'Power BI',
+        'Excel (pivot tables, macros)',
+        'Jupyter Notebooks',
+        'Markdown',
+        'YAML',
+        'LaTeX',
+        'Figma',
         'Requirements & acceptance criteria',
         'User stories',
         'SDLC',
@@ -407,6 +434,28 @@ export const resume: Resume = {
         'Financial modeling',
         'Mortgage / refinance analytics',
         'Decision-support systems',
+      ],
+    },
+    {
+      label: 'AI/ML & data',
+      items: [
+        'Python',
+        'SQL',
+        'Pandas',
+        'NumPy',
+        'scikit-learn',
+        'Machine Learning',
+        'Deep Learning',
+        'PyTorch',
+        'TensorFlow',
+        'Keras',
+        'GenAI',
+        'RAG',
+        'NLP',
+        'LangGraph',
+        'Anomaly detection',
+        'Data analysis',
+        'Data visualization',
       ],
     },
     {
@@ -610,12 +659,21 @@ export const resume: Resume = {
   ],
   extracurriculars: [
     {
+      title: 'Operations Director',
+      org: 'GenAI Genesis',
+      location: 'Toronto, Canada',
+      dates: '2027',
+      bullets: [
+        'Leading hospitality and catering operations for the GenAI Genesis 2027 hackathon, coordinating multiple priorities across schedules, logistics, and attendee needs.',
+      ],
+    },
+    {
       title: 'Events Director',
       org: 'UW Product Management Club',
       location: 'Waterloo, Canada',
       dates: 'Sept 2025 – Dec 2025',
       bullets: [
-        'Led end-to-end event planning and execution for UW PMC, from ideation and run-of-show through follow-up, balancing sponsor needs, venue constraints, and attendee experience.',
+        'Led end-to-end event planning for 10 sponsors, coordinating venues, volunteers, contingencies, and marketing campaigns that grew engagement to 350+ members.',
         'Partnered with marketing on campaigns that lifted attendance and engagement; aligned messaging with club leadership goals.',
         'Delegated setup/teardown and volunteer roles for small- and large-scale events; de-risked day-of logistics with contingency checklists.',
       ],
@@ -633,7 +691,8 @@ export const resume: Resume = {
     },
   ],
   certifications: [
-    'Completed AWS Beginners certification and Data Analysis Certification by LinkedIn, API Postman certification.',
+    'Received a US$3,000 Meta x MLH PE Fellowship stipend; placed 4th of 30 teams in a cybersecurity competition (CTF).',
+    'Completed the AWS Cloud Practitioner certification and training in GenAI development and data analysis; LinkedIn Data Analysis and Postman API certifications.',
     'Won Gold Sponsor TD Best AI Hack to detect financial fraud at GenAI Genesis hackathon 2026.',
   ],
 };
